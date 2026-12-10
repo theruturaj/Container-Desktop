@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="cd-token" content="__CD_TOKEN__">
+  <title>Container Desk</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><img src="/icon.svg" alt="" width="22" height="22"> Container Desk</div>
+    <nav id="nav">
+      <a href="#containers" data-view="containers">Containers <span class="count" id="count-containers"></span></a>
+      <a href="#images" data-view="images">Images <span class="count" id="count-images"></span></a>
+      <a href="#volumes" data-view="volumes">Volumes</a>
+      <a href="#networks" data-view="networks">Networks</a>
+      <a href="#system" data-view="system">System</a>
+    </nav>
+    <div class="engine" id="engine"><span class="dot"></span><span id="engine-text">Connecting…</span></div>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <h1 id="view-title">Containers</h1>
+      <div class="toolbar" id="toolbar"></div>
+    </header>
+    <section id="view" class="view" aria-live="polite"></section>
+  </main>
+
+  <div id="drawer" class="drawer" hidden>
+    <div class="drawer-head">
+      <div>
+        <div class="drawer-title" id="drawer-title"></div>
+        <div class="muted small" id="drawer-sub"></div>
+      </div>
+      <div class="drawer-actions" id="drawer-actions"></div>
+      <button class="icon-btn" id="drawer-close" title="Close (Esc)" aria-label="Close">✕</button>
+    </div>
+    <div class="tabs" id="drawer-tabs">
+      <button data-tab="logs" class="active">Logs</button>
+      <button data-tab="inspect">Inspect</button>
+      <button data-tab="stats">Stats</button>
+    </div>
+    <div class="drawer-body" id="drawer-body"></div>
+  </div>
+
+  <dialog id="modal"><form method="dialog" id="modal-form"></form></dialog>
+  <div id="toasts" class="toasts" role="status"></div>
+</body>
+</html>

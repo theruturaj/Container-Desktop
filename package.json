@@ -1,0 +1,15 @@
+{
+  "name": "container-desk",
+  "version": "0.1.0",
+  "description": "Lightweight desktop-style web UI for Apple's `container` CLI",
+  "private": true,
+  "license": "MIT",
+  "bin": { "container-desk": "bin/container-desk.js" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node bin/container-desk.js --open",
+    "dev": "node --watch bin/container-desk.js",
+    "test": "node --test test/*.test.js",
+    "coverage": "node --test --experimental-test-coverage test/*.test.js"
+  }
+}
