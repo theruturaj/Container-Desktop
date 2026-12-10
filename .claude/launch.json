@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "container-desk",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["bin/container-desk.js"],
+      "port": 7777
+    }
+  ]
+}
